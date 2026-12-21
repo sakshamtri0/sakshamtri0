@@ -3,7 +3,7 @@
   Hey there, I'm Saksham Kumar Tripathi!
 </h1>
 
-<h3 align="center">Software Engineer @ LTM | SDET | Test Automation Engineer | AI in Automation Explorer | Problem Solver</h3>
+<h3 align="center">Software Engineer @ LTM | SDET | Test Automation Engineer | AI in Automation Explorer</h3>
 
 <p align="center">
   <a href="https://github.com/sakshamtri0">
